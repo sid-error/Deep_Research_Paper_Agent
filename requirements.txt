@@ -1,0 +1,12 @@
+# ── Google ADK (agent runtime, Runner, Sessions, Events) ─────────────────────
+google-adk>=0.1.0
+
+# ── Core DSPy (Signatures, Modules, ChainOfThought, ColBERTv2) ───────────────
+dspy>=2.5.0
+
+# ── Google Gemini access (via DSPy's LiteLLM integration) ────────────────────
+google-generativeai>=0.8.0
+litellm>=1.40.0
+
+# ── Environment variable loading ─────────────────────────────────────────────
+python-dotenv>=1.0.0
